@@ -1,0 +1,12 @@
+{
+  "name": "Delhi–Kanpur (subset)",
+  "stations": [
+    { "code": "DLI", "name": "Delhi", "km": 0, "has_loop": true },
+    { "code": "GZB", "name": "Ghaziabad", "km": 25, "has_loop": true },
+    { "code": "CPB", "name": "Chipiyana Buzurg", "km": 32, "has_loop": true },
+    { "code": "ALJN", "name": "Aligarh Jn", "km": 126, "has_loop": true },
+    { "code": "ETW", "name": "Etawah", "km": 302, "has_loop": true },
+    { "code": "PHD", "name": "Phaphund", "km": 352, "has_loop": true },
+    { "code": "CNB", "name": "Kanpur Central", "km": 440, "has_loop": true }
+  ]
+}
